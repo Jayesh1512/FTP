@@ -1,1 +1,36 @@
-__pycache__
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# FastAPI auto-generated
+*.db
+shared/
+
+# Uvicorn/Pydroid/Termux specific (if any caches exist)
+*.pid
